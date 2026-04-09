@@ -1,0 +1,18 @@
+
+.carousel .carousel-indicators .round{
+    border-radius: 50%;
+    width: 15px;
+    height: 15px;
+}
+
+.carousel .carousel-item img{
+    height: 720px;
+}
+
+.carousel .carousel-item .inner-img img{
+    width: 600px;
+    object-fit: contain;
+    height: 700px;
+    left: 30%;
+}
+
